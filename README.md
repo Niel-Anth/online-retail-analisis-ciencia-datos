@@ -20,11 +20,12 @@ PowerShell:
 
     py -m venv .venv
     .venv\Scripts\python.exe -m pip install -r requirements.txt
-    .venv\Scripts\python.exe analysis/01_exploracion_diagnostico.py
     .venv\Scripts\python.exe analysis/02_limpieza_preparacion.py
     .venv\Scripts\python.exe analysis/03_analisis_descriptivo.py
     .venv\Scripts\python.exe analysis/04_visualizacion.py
     .venv\Scripts\python.exe analysis/05_hallazgos_conclusiones.py
+
+La ETAPA 1 se documenta y ejecuta mediante el [notebook de exploración](analysis/01_exploracion_diagnostico.ipynb). Ábrelo en Jupyter o VS Code y ejecuta sus celdas con el archivo de datos descargado localmente.
 
 Las salidas por fila y factura se crean solo localmente y están ignoradas por Git. Revisa validaciones antes de reutilizar resultados.
 
@@ -32,16 +33,12 @@ Las salidas por fila y factura se crean solo localmente y están ignoradas por G
 
 El sitio está en docs. Para rehacer sus indicadores, usa los agregados versionados:
 
-    .venv\Scripts\python.exe scripts/generar_datos_sitio.py
+    .venv\Scripts\python.exe scripts/generar_datos_sitio.py --repo-url "https://github.com/Niel-Anth/online-retail-analisis-ciencia-datos" --pages-url "https://niel-anth.github.io/online-retail-analisis-ciencia-datos/"
 
-Después de crear un repositorio público, regenera los enlaces con:
-
-    .venv\Scripts\python.exe scripts/generar_datos_sitio.py --repo-url "https://github.com/USUARIO/REPOSITORIO" --pages-url "https://USUARIO.github.io/REPOSITORIO/"
-
-Activa GitHub Pages en Settings > Pages, con Deploy from a branch, main y carpeta /docs. Comprueba la página sin iniciar sesión antes de declararla publicada.
+El repositorio y la página pública están disponibles en los enlaces al final de este README. La página comprobada se sirve desde la rama `main` y la carpeta `/docs`.
 
 ## Fuente y licencia
 
 Chen, D. (2015), Online Retail, UCI Machine Learning Repository, DOI [https://doi.org/10.24432/C5BW33](https://doi.org/10.24432/C5BW33). La ficha informa CC BY 4.0. La atribución corresponde al dataset de referencia; el archivo local no tiene fecha de descarga registrada.
 
-Enlaces GitHub y Pages: pendientes de publicación verificada. El código del proyecto no declara una licencia propia.
+Repositorio: [online-retail-analisis-ciencia-datos](https://github.com/Niel-Anth/online-retail-analisis-ciencia-datos). Página publicada: [Online Retail | Análisis de ventas](https://niel-anth.github.io/online-retail-analisis-ciencia-datos/). El código del proyecto no declara una licencia propia.
