@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Exploración descriptiva de Online Retail con resultados agregados y limitaciones documentadas.">
+<title>Online Retail | Análisis de ventas</title><style>
+:root{--ink:#142d3b;--muted:#526574;--blue:#174d66;--teal:#3e8291;--line:#d7e1e6;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,"Segoe UI",sans-serif;color:var(--ink);background:#f8fafb}
+a{color:#135a78}header{background:linear-gradient(125deg,#12364a,#1e7180);color:white;padding:3.4rem max(1.2rem,calc((100vw - 1080px)/2))}
+header h1{max-width:850px;margin:.8rem 0;font-size:clamp(2rem,5vw,3.5rem);line-height:1.1}header p{max-width:760px;color:#e4f1f2}
+nav{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.4rem}nav a{color:#fff;font-weight:600}
+main{max-width:1080px;margin:auto;padding:1.5rem 1.2rem 4rem}section{margin:2rem 0}h2{font-size:1.6rem;line-height:1.2}
+.pill{display:inline-block;background:#e1edf0;color:var(--ink);border-radius:20px;padding:.2rem .65rem;font-size:.85rem}
+.callout{background:#eaf2f5;border-left:4px solid var(--teal);padding:1rem 1.2rem;border-radius:0 8px 8px 0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1rem;box-shadow:0 3px 12px #15394a0a}
+.metric{font-size:1.4rem;font-weight:750;color:var(--blue);margin:.3rem 0}.muted{color:var(--muted);font-size:.92rem}
+.chart img{width:100%;height:auto;display:block;border-radius:6px;margin:.6rem 0}.list{padding-left:1.2rem}footer{border-top:1px solid var(--line);padding:1.5rem;color:var(--muted);font-size:.9rem}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.charts,.two{grid-template-columns:1fr}header{padding-top:2.5rem;padding-bottom:2.5rem}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<header><span class="pill">Fundamentos de Ciencia de Datos · 2026-20</span>
+<h1>Comportamiento de las ventas de Online Retail</h1>
+<p>Exploración, limpieza auditable, estadística descriptiva y visualización de transacciones históricas. Esta página presenta resultados agregados.</p>
+<nav><a href="#pregunta">Pregunta</a><a href="#indicadores">Indicadores</a><a href="#graficos">Gráficos</a><a href="#hallazgos">Hallazgos</a><a href="#datos">Datos y límites</a></nav></header>
+<main><section id="pregunta"><h2>Pregunta del proyecto</h2>
+<p class="callout">¿Cómo se comportaron las ventas entre diciembre de 2010 y diciembre de 2011 y qué patrones aparecen por país, mes, producto e importe de transacción?</p>
+<p>Audiencia objetivo: responsables de gestión comercial de pequeños comercios electrónicos. Los resultados sirven como referencia descriptiva para comprender ventas, mercados y productos; describen patrones observados y no atribuyen causalidad.</p></section>
+<section id="indicadores"><h2>Indicadores principales</h2><div class="grid" id="metrics"><p>Cargando resultados agregados...</p></div><p class="muted" id="period"></p></section>
+<section id="graficos"><h2>Visualizaciones aprobadas</h2><div class="charts">
+<article class="card chart"><h3>Ventas normales por país</h3><img src="assets/01_ventas_por_pais.png" alt="Barras del importe de ventas normales para los diez principales países"><p id="cap-country" class="muted"></p></article>
+<article class="card chart"><h3>Evolución mensual</h3><img src="assets/02_evolucion_mensual_ventas.png" alt="Serie mensual de ventas normales y mes máximo"><p id="cap-month" class="muted"></p></article>
+<article class="card chart"><h3>Productos comerciales con mayor importe</h3><img src="assets/03_productos_comerciales_mayores_ventas.png" alt="Barras horizontales de los diez productos comerciales principales"><p id="cap-product" class="muted"></p></article>
+<article class="card chart"><h3>Distribución de importes por línea</h3><img src="assets/04_distribucion_importes_linea.png" alt="Histograma logarítmico de importes por línea normal"><p id="cap-line" class="muted"></p></article></div></section>
+<section id="hallazgos"><h2>Hallazgos y conclusiones</h2><div id="findings"></div><p>Los resultados describen este archivo histórico; no explican causas ni estiman el mercado actual.</p></section>
+<section id="datos"><h2>Datos, tratamiento y limitaciones</h2><div class="two">
+<div class="card"><h3>Fuente y licencia</h3><p id="source"></p><p>La copia local coincide en nombre, esquema y periodo con la ficha de referencia, pero la fecha y procedencia exactas no están registradas. El Excel y el CSV limpio no se redistribuyen.</p></div>
+<div class="card"><h3>Calidad y alcance</h3><ul id="limits" class="list"></ul><p>Cancelaciones, devoluciones presuntas, precios no positivos y ajustes se distinguen de ventas normales. Diciembre de 2011 está incompleto.</p></div></div>
+<p class="callout"><strong>Privacidad:</strong> CustomerID permite vincular compras. Se publican agregados y gráficos; no IDs ni archivos por factura o línea. No se intenta reidentificar compradores.</p></section>
+<section id="enlaces"><h2>Enlaces del proyecto</h2><p id="repo-link">Repositorio GitHub: pendiente de publicación.</p><p id="page-link">Página pública: pendiente de publicación.</p></section></main>
+<footer>Resultados generados desde tablas agregadas con Python y pandas. Importes en GBP (£). Esta página no contiene registros individuales de clientes o transacciones.</footer>
+<script>
+const number=(n,d=3)=>new Intl.NumberFormat("es-PE",{minimumFractionDigits:d,maximumFractionDigits:d}).format(n);
+const gbp=n=>"£"+number(n,3), pct=n=>number(n,2)+"%";
+fetch("data/resumen_publico.json").then(r=>{if(!r.ok)throw Error("HTTP");return r.json()}).then(d=>{
+ const cards=[["Venta normal acumulada",gbp(d.amounts.normal_gross_gbp),"Importe de líneas normales"],
+ ["País líder",gbp(d.country.leader_gbp),d.country.leader+" · "+pct(d.country.leader_share_pct)],
+ ["Mes máximo",gbp(d.month.leader_gbp),d.month.leader+" · "+pct(d.month.leader_share_pct)],
+ ["Mediana por línea",gbp(d.line.median_gbp),"Importe por línea normal"]];
+ document.getElementById("metrics").innerHTML=cards.map(c=>"<article class='card'><div class='muted'>"+c[0]+"</div><div class='metric'>"+c[1]+"</div><div class='muted'>"+c[2]+"</div></article>").join("");
+ document.getElementById("period").textContent="Periodo: "+d.period.start+" a "+d.period.end+" · "+new Intl.NumberFormat("es-PE").format(d.counts.normal_lines)+" líneas normales; "+new Intl.NumberFormat("es-PE").format(d.counts.normal_invoice_ids)+" facturas con líneas normales.";
+ document.getElementById("cap-country").textContent=d.country.leader+" representa "+pct(d.country.leader_share_pct)+" del importe normal; el top 10 reúne "+pct(d.country.top10_share_pct)+".";
+ document.getElementById("cap-month").textContent="Máximo: "+d.month.leader+", "+gbp(d.month.leader_gbp)+". Diciembre de 2011 llega al día 9.";
+ document.getElementById("cap-product").textContent="Producto líder: "+d.product.leader_code+" · "+d.product.leader_description+", "+gbp(d.product.leader_gbp)+" en "+new Intl.NumberFormat("es-PE").format(d.product.leader_lines)+" líneas.";
+ document.getElementById("cap-line").textContent="Mediana "+gbp(d.line.median_gbp)+"; percentil 95 "+gbp(d.line.p95_gbp)+".";
+ document.getElementById("findings").innerHTML="<ol><li>"+d.country.leader+" concentra "+gbp(d.country.leader_gbp)+" ("+pct(d.country.leader_share_pct)+") de las ventas normales.</li><li>"+d.month.leader+" es el máximo mensual con "+gbp(d.month.leader_gbp)+"; el último diciembre es parcial.</li><li>La mediana por línea es "+gbp(d.line.median_gbp)+" y el percentil 95 "+gbp(d.line.p95_gbp)+"; el máximo de "+gbp(d.line.max_gbp)+" corresponde a "+new Intl.NumberFormat("es-PE").format(d.line.max_quantity)+" unidades en una línea.</li></ol>";
+ document.getElementById("source").innerHTML="<a href='"+d.source.url+"' rel='noreferrer'>"+d.source.name+"</a>. DOI: <a href='"+d.source.doi+"' rel='noreferrer'>"+d.source.doi+"</a>. Licencia: <a href='"+d.source.license_url+"' rel='noreferrer'>"+d.source.license+"</a>.";
+ document.getElementById("limits").innerHTML="<li>"+new Intl.NumberFormat("es-PE").format(d.limitations.customer_missing)+" filas sin CustomerID ("+pct(d.limitations.customer_missing_pct)+").</li><li>"+new Intl.NumberFormat("es-PE").format(d.limitations.description_missing)+" descripciones vacías.</li><li>"+new Intl.NumberFormat("es-PE").format(d.counts.cancel_lines)+" líneas de cancelación, neto "+gbp(d.amounts.cancel_net_gbp)+".</li><li>"+new Intl.NumberFormat("es-PE").format(d.counts.presumed_return_lines)+" devoluciones presuntas con importe registrado cero; el reembolso no se infiere.</li><li>"+new Intl.NumberFormat("es-PE").format(d.limitations.zero_price)+" precios cero y "+new Intl.NumberFormat("es-PE").format(d.limitations.negative_price)+" precios negativos, conservados y clasificados.</li>";
+ if(d.links.repository)document.getElementById("repo-link").innerHTML="<a href='"+d.links.repository+"'>Repositorio GitHub</a>";
+ if(d.links.page)document.getElementById("page-link").innerHTML="<a href='"+d.links.page+"'>Página pública</a>";
+}).catch(()=>{document.getElementById("metrics").textContent="No se pudo leer el resumen. Abre el sitio mediante un servidor web local."});
+</script></body></html>

@@ -1,0 +1,16 @@
+﻿grupo,variable,unidad,n_registros,valores_faltantes,media,mediana,moda,numero_de_modas,minimo,maximo,rango,desviacion_estandar_muestral,varianza_muestral,p05,p25,p75,p95
+ajuste_comercial_deuda,Quantity,unidades por línea,3,0,1.0,1.0,1.0,1,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0
+ajuste_comercial_deuda,UnitPrice,GBP (£) por unidad,3,0,-3687.353333,-11062.06,-11062.06,1,-11062.06,11062.06,22124.12,12773.366638,163158895.258133,-11062.06,-11062.06,0.0,8849.648
+ajuste_comercial_deuda,importe_linea_gbp,GBP (£) por línea,3,0,-3687.353333,-11062.06,-11062.06,1,-11062.06,11062.06,22124.12,12773.366638,163158895.258133,-11062.06,-11062.06,0.0,8849.648
+cancelacion_C,Quantity,unidades por línea,9251,0,-29.78705,-2.0,-1.0,1,-80995.0,-1.0,80994.0,1147.997592,1317898.471188,-36.0,-6.0,-1.0,-1.0
+cancelacion_C,UnitPrice,GBP (£) por unidad,9251,0,48.57043,2.95,1.25,1,0.01,38970.0,38969.99,667.926393,446125.666097,0.55,1.45,5.95,16.95
+cancelacion_C,importe_linea_gbp,GBP (£) por línea,9251,0,-96.63601,-8.5,-4.95,1,-168469.6,-0.12,168469.48,2043.923629,4177623.801901,-137.595,-17.7,-3.7,-1.25
+devolucion_sin_prefijo_C,Quantity,unidades por línea,1336,0,-154.907934,-30.0,-1.0,1,-9600.0,-1.0,9599.0,588.292456,346088.01324,-658.75,-84.0,-8.0,-1.0
+devolucion_sin_prefijo_C,UnitPrice,GBP (£) por unidad,1336,0,0.0,0.0,0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+devolucion_sin_prefijo_C,importe_linea_gbp,GBP (£) por línea,1336,0,0.0,0.0,0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+linea_precio_cero,Quantity,unidades por línea,1174,0,61.837308,3.0,1.0,1,1.0,12540.0,12539.0,454.442215,206517.727132,1.0,1.0,20.0,181.4
+linea_precio_cero,UnitPrice,GBP (£) por unidad,1174,0,0.0,0.0,0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+linea_precio_cero,importe_linea_gbp,GBP (£) por línea,1174,0,0.0,0.0,0.0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+venta_normal,Quantity,unidades por línea,524877,0,10.616619,4.0,1.0,1,1.0,80995.0,80994.0,156.280179,24423.494359,1.0,1.0,11.0,30.0
+venta_normal,UnitPrice,GBP (£) por unidad,524877,0,3.901505,2.08,1.25,1,0.001,13541.33,13541.329,32.7068,1069.734785,0.42,1.25,4.13,9.95
+venta_normal,importe_linea_gbp,GBP (£) por línea,524877,0,20.254362,9.92,15.0,1,0.001,168469.6,168469.599,271.266011,73585.24881,1.25,3.9,17.7,59.8

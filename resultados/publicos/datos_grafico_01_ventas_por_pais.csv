@@ -1,0 +1,11 @@
+﻿Country,tipo_registro,registros,facturas_distintas,unidades_positivas,unidades_negativas_firmadas,unidades_netos,lineas_importe_positivo,lineas_importe_negativo,lineas_importe_cero,importe_positivo_bruto_gbp,importe_negativo_firmado_gbp,importe_neto_gbp
+United Kingdom,venta_normal,479984,18018,4646905,0,4646905,479984,0,0,8990682.034,0.0,8990682.034
+Netherlands,venta_normal,2359,94,200361,0,200361,2359,0,0,285446.34,0.0,285446.34
+EIRE,venta_normal,7879,288,147007,0,147007,7879,0,0,283140.52,0.0,283140.52
+Germany,venta_normal,9025,457,119154,0,119154,9025,0,0,228678.4,0.0,228678.4
+France,venta_normal,8392,392,112060,0,112060,8392,0,0,209625.37,0.0,209625.37
+Australia,venta_normal,1181,57,83891,0,83891,1181,0,0,138453.81,0.0,138453.81
+Spain,venta_normal,2479,90,27933,0,27933,2479,0,0,61558.56,0.0,61558.56
+Switzerland,venta_normal,1958,54,30617,0,30617,1958,0,0,57067.6,0.0,57067.6
+Belgium,venta_normal,2031,98,23237,0,23237,2031,0,0,41196.34,0.0,41196.34
+Sweden,venta_normal,450,36,36078,0,36078,450,0,0,38367.83,0.0,38367.83

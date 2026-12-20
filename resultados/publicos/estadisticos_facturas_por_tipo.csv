@@ -1,0 +1,31 @@
+﻿grupo,variable,unidad,n_registros,valores_faltantes,media,mediana,moda,numero_de_modas,minimo,maximo,rango,desviacion_estandar_muestral,varianza_muestral,p05,p25,p75,p95
+ajuste_comercial_deuda,lineas,líneas por factura,3,0,1.0,1.0,1,1,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0
+ajuste_comercial_deuda,unidades_netos,unidades netas por factura,3,0,1.0,1.0,1,1,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0
+ajuste_comercial_deuda,importe_positivo_bruto_gbp,GBP (£) por factura,3,0,3687.353333,0.0,0.000,1,0.0,11062.06,11062.06,6386.683319,40789723.814533,0.0,0.0,5531.03,9955.854
+ajuste_comercial_deuda,importe_negativo_firmado_gbp,GBP (£) por factura,3,0,-7374.706667,-11062.06,-11062.060,1,-11062.06,0.0,11062.06,6386.683319,40789723.814533,-11062.06,-11062.06,-5531.03,-1106.206
+ajuste_comercial_deuda,importe_neto_gbp,GBP (£) por factura,3,0,-3687.353333,-11062.06,-11062.060,1,-11062.06,11062.06,22124.12,12773.366638,163158895.258133,-11062.06,-11062.06,0.0,8849.648
+cancelacion_C,lineas,líneas por factura,3836,0,2.411627,1.0,1,1,1.0,101.0,100.0,3.720238,13.840167,1.0,1.0,2.0,7.0
+cancelacion_C,unidades_netos,unidades netas por factura,3836,0,-71.835245,-3.0,-1,1,-80995.0,-1.0,80994.0,1790.925834,3207415.343383,-96.0,-10.0,-1.0,-1.0
+cancelacion_C,importe_positivo_bruto_gbp,GBP (£) por factura,3836,0,0.0,0.0,0.000,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+cancelacion_C,importe_negativo_firmado_gbp,GBP (£) por factura,3836,0,-233.049982,-16.84,-4.950,1,-168469.6,-0.39,168469.21,3195.762532,10212898.159822,-448.525,-41.35,-7.95,-2.3775
+cancelacion_C,importe_neto_gbp,GBP (£) por factura,3836,0,-233.049982,-16.84,-4.950,1,-168469.6,-0.39,168469.21,3195.762532,10212898.159822,-448.525,-41.35,-7.95,-2.3775
+devolucion_sin_prefijo_C,lineas,líneas por factura,1336,0,1.0,1.0,1,1,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0
+devolucion_sin_prefijo_C,unidades_netos,unidades netas por factura,1336,0,-154.907934,-30.0,-1,1,-9600.0,-1.0,9599.0,588.292456,346088.01324,-658.75,-84.0,-8.0,-1.0
+devolucion_sin_prefijo_C,importe_positivo_bruto_gbp,GBP (£) por factura,1336,0,0.0,0.0,0.000,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+devolucion_sin_prefijo_C,importe_negativo_firmado_gbp,GBP (£) por factura,1336,0,0.0,0.0,0.000,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+devolucion_sin_prefijo_C,importe_neto_gbp,GBP (£) por factura,1336,0,0.0,0.0,0.000,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+linea_precio_cero,lineas,líneas por factura,766,0,1.016971,1.0,1,1,1.0,6.0,5.0,0.230882,0.053306,1.0,1.0,1.0,1.0
+linea_precio_cero,unidades_netos,unidades netas por factura,766,0,92.140992,9.0,1,1,1.0,12540.0,12539.0,560.912271,314622.576174,1.0,2.0,36.0,243.75
+linea_precio_cero,importe_positivo_bruto_gbp,GBP (£) por factura,766,0,0.0,0.0,0.000,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+linea_precio_cero,importe_negativo_firmado_gbp,GBP (£) por factura,766,0,0.0,0.0,0.000,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+linea_precio_cero,importe_neto_gbp,GBP (£) por factura,766,0,0.0,0.0,0.000,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mixta,lineas,líneas por factura,53,0,58.735849,25.0,2 | 3,2,2.0,652.0,650.0,101.631149,10328.890421,2.0,7.0,59.0,178.6
+mixta,unidades_netos,unidades netas por factura,53,0,466.735849,144.0,2 | 32 | 117,3,2.0,2858.0,2856.0,685.750211,470253.351959,6.8,72.0,508.0,2172.2
+mixta,importe_positivo_bruto_gbp,GBP (£) por factura,53,0,1773.347358,498.79,múltiple (53 valores); primeros: 14.950 | 41.600 | 46.800 | 48.000 | 62.120 | 72.000 | 76.500 | 87.960 | 91.480 | 95.780 | …,53,14.95,18745.86,18730.91,3493.98786,12207951.166747,47.52,250.0,1234.0,8977.326
+mixta,importe_negativo_firmado_gbp,GBP (£) por factura,53,0,0.0,0.0,0.000,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+mixta,importe_neto_gbp,GBP (£) por factura,53,0,1773.347358,498.79,múltiple (53 valores); primeros: 14.950 | 41.600 | 46.800 | 48.000 | 62.120 | 72.000 | 76.500 | 87.960 | 91.480 | 95.780 | …,53,14.95,18745.86,18730.91,3493.98786,12207951.166747,47.52,250.0,1234.0,8977.326
+venta_normal,lineas,líneas por factura,19906,0,26.231237,15.0,1,1,1.0,1114.0,1113.0,47.043822,2213.121156,1.0,6.0,29.0,76.0
+venta_normal,unidades_netos,unidades netas por factura,19906,0,278.795288,150.0,1,1,1.0,80995.0,80994.0,955.639742,913247.317398,7.0,69.0,295.0,800.75
+venta_normal,importe_positivo_bruto_gbp,GBP (£) por factura,19906,0,529.340969,303.22,15.000,1,0.38,168469.6,168469.22,1771.128452,3136895.992873,22.2,151.6525,492.275,1574.0525
+venta_normal,importe_negativo_firmado_gbp,GBP (£) por factura,19906,0,0.0,0.0,0.000,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+venta_normal,importe_neto_gbp,GBP (£) por factura,19906,0,529.340969,303.22,15.000,1,0.38,168469.6,168469.22,1771.128452,3136895.992873,22.2,151.6525,492.275,1574.0525

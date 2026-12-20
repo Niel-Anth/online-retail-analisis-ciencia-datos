@@ -1,0 +1,2 @@
+﻿tipo_pandas,fecha_minima,fecha_maxima,fechas_faltantes,fechas_no_interpretables
+datetime64[us],2010-12-01 08:26:00,2011-12-09 12:50:00,0,0

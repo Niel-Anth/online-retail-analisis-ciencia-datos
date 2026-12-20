@@ -1,0 +1,13 @@
+﻿StockCode,descripcion_observada,motivo_exclusion,lineas_venta_normal_excluidas,importe_positivo_excluido_gbp
+POST,POSTAGE,POSTAGE: servicio postal/envío,1126,78101.88
+DOT,DOTCOM POSTAGE,DOTCOM POSTAGE: servicio de envío de compras web,706,206248.77
+C2,CARRIAGE,CARRIAGE: cargo de transporte,141,7051.0
+23444,Next Day Carriage,Next Day Carriage: servicio de entrega,79,1200.0
+M,Manual,Manual: línea manual sin producto identificable,317,77752.82
+D,Discount,Discount: ajuste/descuento comercial,0,0.0
+S,SAMPLES,SAMPLES: muestras; no es venta de producto comercial,2,63.05
+BANK CHARGES,Bank Charges,Bank Charges: cargo bancario,12,165.001
+AMAZONFEE,AMAZON FEE,AMAZON FEE: tarifa/cargo de plataforma,2,13761.09
+CRUK,CRUK Commission,CRUK Commission: comisión,0,0.0
+B,Adjust bad debt,Adjust bad debt: ajuste de deuda,0,0.0
+23595,adjustment,adjustment: código de ajuste,0,0.0

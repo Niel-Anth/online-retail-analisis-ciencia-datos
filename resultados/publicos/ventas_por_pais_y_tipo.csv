@@ -1,0 +1,81 @@
+﻿Country,tipo_registro,registros,facturas_distintas,unidades_positivas,unidades_negativas_firmadas,unidades_netos,lineas_importe_positivo,lineas_importe_negativo,lineas_importe_cero,importe_positivo_bruto_gbp,importe_negativo_firmado_gbp,importe_neto_gbp
+Australia,cancelacion_C,74,12,0,-556,-556,0,74,0,0.0,-1444.04,-1444.04
+Australia,linea_precio_cero,3,3,308,0,308,0,0,3,0.0,0.0,0.0
+Australia,venta_normal,1181,57,83891,0,83891,1181,0,0,138453.81,0.0,138453.81
+Austria,cancelacion_C,3,2,0,-54,-54,0,3,0,0.0,-44.36,-44.36
+Austria,venta_normal,398,17,4881,0,4881,398,0,0,10198.68,0.0,10198.68
+Bahrain,cancelacion_C,1,1,0,-54,-54,0,1,0,0.0,-205.74,-205.74
+Bahrain,venta_normal,18,3,314,0,314,18,0,0,754.14,0.0,754.14
+Belgium,cancelacion_C,38,21,0,-85,-85,0,38,0,0.0,-285.38,-285.38
+Belgium,venta_normal,2031,98,23237,0,23237,2031,0,0,41196.34,0.0,41196.34
+Brazil,venta_normal,32,1,356,0,356,32,0,0,1143.6,0.0,1143.6
+Canada,venta_normal,151,6,2763,0,2763,151,0,0,3666.38,0.0,3666.38
+Channel Islands,cancelacion_C,10,7,0,-12,-12,0,10,0,0.0,-364.15,-364.15
+Channel Islands,venta_normal,747,26,9485,0,9485,747,0,0,20440.54,0.0,20440.54
+Cyprus,cancelacion_C,8,4,0,-44,-44,0,8,0,0.0,-644.09,-644.09
+Cyprus,venta_normal,603,16,6340,0,6340,603,0,0,13502.85,0.0,13502.85
+Czech Republic,cancelacion_C,5,3,0,-79,-79,0,5,0,0.0,-119.02,-119.02
+Czech Republic,venta_normal,25,2,671,0,671,25,0,0,826.74,0.0,826.74
+Denmark,cancelacion_C,9,3,0,-47,-47,0,9,0,0.0,-187.2,-187.2
+Denmark,venta_normal,380,18,8235,0,8235,380,0,0,18955.34,0.0,18955.34
+EIRE,cancelacion_C,301,72,0,-4786,-4786,0,301,0,0.0,-20147.14,-20147.14
+EIRE,linea_precio_cero,4,3,274,0,274,0,0,4,0.0,0.0,0.0
+EIRE,venta_normal,7879,288,147007,0,147007,7879,0,0,283140.52,0.0,283140.52
+European Community,cancelacion_C,1,1,0,-2,-2,0,1,0,0.0,-8.5,-8.5
+European Community,venta_normal,60,4,499,0,499,60,0,0,1300.25,0.0,1300.25
+Finland,cancelacion_C,10,7,0,-38,-38,0,10,0,0.0,-219.34,-219.34
+Finland,venta_normal,685,41,10704,0,10704,685,0,0,22546.08,0.0,22546.08
+France,cancelacion_C,148,69,0,-1623,-1623,0,148,0,0.0,-12308.26,-12308.26
+France,linea_precio_cero,1,1,1,0,1,0,0,1,0.0,0.0,0.0
+France,venta_normal,8392,392,112060,0,112060,8392,0,0,209625.37,0.0,209625.37
+Germany,cancelacion_C,453,146,0,-1815,-1815,0,453,0,0.0,-7168.93,-7168.93
+Germany,linea_precio_cero,2,2,2,0,2,0,0,2,0.0,0.0,0.0
+Germany,venta_normal,9025,457,119154,0,119154,9025,0,0,228678.4,0.0,228678.4
+Greece,cancelacion_C,1,1,0,-1,-1,0,1,0,0.0,-50.0,-50.0
+Greece,venta_normal,145,5,1557,0,1557,145,0,0,4760.52,0.0,4760.52
+Hong Kong,cancelacion_C,4,4,0,-4,-4,0,4,0,0.0,-5574.76,-5574.76
+Hong Kong,venta_normal,280,11,4713,0,4713,280,0,0,15483.0,0.0,15483.0
+Iceland,venta_normal,182,7,2458,0,2458,182,0,0,4310.0,0.0,4310.0
+Israel,cancelacion_C,2,1,0,-56,-56,0,2,0,0.0,-227.44,-227.44
+Israel,venta_normal,292,8,4406,0,4406,292,0,0,8129.41,0.0,8129.41
+Italy,cancelacion_C,45,17,0,-113,-113,0,45,0,0.0,-592.73,-592.73
+Italy,venta_normal,758,38,8112,0,8112,758,0,0,17483.24,0.0,17483.24
+Japan,cancelacion_C,37,9,0,-798,-798,0,37,0,0.0,-2075.75,-2075.75
+Japan,venta_normal,321,19,26016,0,26016,321,0,0,37416.37,0.0,37416.37
+Lebanon,venta_normal,45,1,386,0,386,45,0,0,1693.88,0.0,1693.88
+Lithuania,venta_normal,35,4,652,0,652,35,0,0,1661.06,0.0,1661.06
+Malta,cancelacion_C,15,5,0,-26,-26,0,15,0,0.0,-220.12,-220.12
+Malta,venta_normal,112,5,970,0,970,112,0,0,2725.59,0.0,2725.59
+Netherlands,cancelacion_C,8,6,0,-809,-809,0,8,0,0.0,-784.8,-784.8
+Netherlands,linea_precio_cero,4,1,576,0,576,0,0,4,0.0,0.0,0.0
+Netherlands,venta_normal,2359,94,200361,0,200361,2359,0,0,285446.34,0.0,285446.34
+Norway,cancelacion_C,14,4,0,-91,-91,0,14,0,0.0,-1001.98,-1001.98
+Norway,linea_precio_cero,1,1,2,0,2,0,0,1,0.0,0.0,0.0
+Norway,venta_normal,1071,36,19336,0,19336,1071,0,0,36165.44,0.0,36165.44
+Poland,cancelacion_C,11,5,0,-31,-31,0,11,0,0.0,-121.51,-121.51
+Poland,venta_normal,330,19,3684,0,3684,330,0,0,7334.65,0.0,7334.65
+Portugal,cancelacion_C,18,13,0,-78,-78,0,18,0,0.0,-4380.08,-4380.08
+Portugal,venta_normal,1492,58,16231,0,16231,1492,0,0,33683.05,0.0,33683.05
+RSA,linea_precio_cero,1,1,1,0,1,0,0,1,0.0,0.0,0.0
+RSA,venta_normal,57,1,351,0,351,57,0,0,1002.31,0.0,1002.31
+Saudi Arabia,cancelacion_C,1,1,0,-5,-5,0,1,0,0.0,-14.75,-14.75
+Saudi Arabia,venta_normal,9,1,80,0,80,9,0,0,145.92,0.0,145.92
+Singapore,cancelacion_C,7,3,0,-7,-7,0,7,0,0.0,-12158.9,-12158.9
+Singapore,venta_normal,222,7,5241,0,5241,222,0,0,21279.29,0.0,21279.29
+Spain,cancelacion_C,48,15,0,-1127,-1127,0,48,0,0.0,-6802.53,-6802.53
+Spain,linea_precio_cero,1,1,11,0,11,0,0,1,0.0,0.0,0.0
+Spain,venta_normal,2479,90,27933,0,27933,2479,0,0,61558.56,0.0,61558.56
+Sweden,cancelacion_C,11,10,0,-446,-446,0,11,0,0.0,-1782.42,-1782.42
+Sweden,venta_normal,450,36,36078,0,36078,450,0,0,38367.83,0.0,38367.83
+Switzerland,cancelacion_C,35,20,0,-305,-305,0,35,0,0.0,-704.55,-704.55
+Switzerland,linea_precio_cero,1,1,1,0,1,0,0,1,0.0,0.0,0.0
+Switzerland,venta_normal,1958,54,30617,0,30617,1958,0,0,57067.6,0.0,57067.6
+USA,cancelacion_C,112,2,0,-1424,-1424,0,112,0,0.0,-1849.47,-1849.47
+USA,venta_normal,179,5,2458,0,2458,179,0,0,3580.39,0.0,3580.39
+United Arab Emirates,venta_normal,68,3,982,0,982,68,0,0,1902.28,0.0,1902.28
+United Kingdom,ajuste_comercial_deuda,3,3,3,0,3,1,2,0,11062.06,-22124.12,-11062.06
+United Kingdom,cancelacion_C,7821,3372,0,-261044,-261044,0,7821,0,0.0,-812491.79,-812491.79
+United Kingdom,devolucion_sin_prefijo_C,1336,1336,0,-206957,-206957,0,0,1336,0.0,0.0,0.0
+United Kingdom,linea_precio_cero,1156,805,71421,0,71421,0,0,1156,0.0,0.0,0.0
+United Kingdom,venta_normal,479984,18018,4646905,0,4646905,479984,0,0,8990682.034,0.0,8990682.034
+Unspecified,venta_normal,442,13,3295,0,3295,442,0,0,4740.94,0.0,4740.94

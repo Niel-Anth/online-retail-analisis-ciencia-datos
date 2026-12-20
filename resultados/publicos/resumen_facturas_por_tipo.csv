@@ -1,0 +1,7 @@
+﻿tipo_transaccion,facturas_distintas,lineas_totales,media_lineas_por_factura,mediana_lineas_por_factura,importe_positivo_bruto_total_gbp,importe_negativo_firmado_total_gbp,importe_neto_total_gbp
+ajuste_comercial_deuda,3,3,1.0,1.0,11062.06,-22124.12,-11062.06
+cancelacion_C,3836,9251,2.411627,1.0,0.0,-893979.73,-893979.73
+devolucion_sin_prefijo_C,1336,1336,1.0,1.0,0.0,0.0,0.0
+linea_precio_cero,766,779,1.016971,1.0,0.0,0.0,0.0
+mixta,53,3113,58.735849,25.0,93987.41,0.0,93987.41
+venta_normal,19906,522159,26.231237,15.0,10537061.334,0.0,10537061.334

@@ -1,0 +1,4 @@
+﻿grupo,variable,unidad,n_registros,valores_faltantes,media,mediana,moda,numero_de_modas,minimo,maximo,rango,desviacion_estandar_muestral,varianza_muestral,p05,p25,p75,p95
+todos_los_registros,Quantity,unidades por línea,536641,0,9.620029,3.0,1.0,1,-80995.0,80995.0,161990.0,219.130156,48018.025326,1.0,1.0,10.0,30.0
+todos_los_registros,UnitPrice,GBP (£) por unidad,536641,0,4.632656,2.08,1.25,1,-11062.06,38970.0,50032.06,97.233118,9454.279166,0.42,1.25,4.13,9.95
+todos_los_registros,importe_linea_gbp,GBP (£) por línea,536641,0,18.123861,9.87,15.0,1,-168469.6,168469.6,336939.2,380.656263,144899.190669,0.84,3.75,17.4,59.4

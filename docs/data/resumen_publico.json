@@ -1,0 +1,118 @@
+{
+  "period": {
+    "start": "2010-12-01 08:26:00",
+    "end": "2011-12-09 12:50:00"
+  },
+  "counts": {
+    "raw_rows": 541909,
+    "clean_rows": 536641,
+    "duplicates_removed": 5268,
+    "normal_lines": 524877,
+    "normal_invoice_ids": 19959,
+    "cancel_lines": 9251,
+    "presumed_return_lines": 1336
+  },
+  "amounts": {
+    "normal_gross_gbp": 10631048.744,
+    "all_types_net_gbp": 9726006.954,
+    "cancel_net_gbp": -893979.73
+  },
+  "country": {
+    "leader": "United Kingdom",
+    "leader_gbp": 8990682.034,
+    "leader_share_pct": 84.57003867162402,
+    "top10_share_pct": 97.20787716106062
+  },
+  "month": {
+    "leader": "2011-11",
+    "leader_gbp": 1503866.78,
+    "leader_share_pct": 14.145987063117918,
+    "series": [
+      {
+        "month": "2010-12",
+        "gbp": 821452.73
+      },
+      {
+        "month": "2011-01",
+        "gbp": 689811.61
+      },
+      {
+        "month": "2011-02",
+        "gbp": 522545.56
+      },
+      {
+        "month": "2011-03",
+        "gbp": 716215.26
+      },
+      {
+        "month": "2011-04",
+        "gbp": 536968.491
+      },
+      {
+        "month": "2011-05",
+        "gbp": 769296.61
+      },
+      {
+        "month": "2011-06",
+        "gbp": 760547.01
+      },
+      {
+        "month": "2011-07",
+        "gbp": 718076.121
+      },
+      {
+        "month": "2011-08",
+        "gbp": 746779.32
+      },
+      {
+        "month": "2011-09",
+        "gbp": 1056435.192
+      },
+      {
+        "month": "2011-10",
+        "gbp": 1151263.73
+      },
+      {
+        "month": "2011-11",
+        "gbp": 1503866.78
+      },
+      {
+        "month": "2011-12",
+        "gbp": 637790.33
+      }
+    ]
+  },
+  "product": {
+    "leader_code": "22423",
+    "leader_description": "REGENCY CAKESTAND 3 TIER",
+    "leader_gbp": 174156.54,
+    "leader_lines": 2007
+  },
+  "line": {
+    "median_gbp": 9.92,
+    "p95_gbp": 59.8,
+    "max_gbp": 168469.6,
+    "max_quantity": 80995,
+    "count": 524877
+  },
+  "limitations": {
+    "customer_missing": 135037,
+    "customer_missing_pct": 25.163377378918124,
+    "description_missing": 1454,
+    "description_missing_pct": 0.2709446352403189,
+    "zero_price": 2510,
+    "negative_price": 2,
+    "december_partial": true
+  },
+  "links": {
+    "repository": "https://github.com/Niel-Anth/online-retail-analisis-ciencia-datos",
+    "page": ""
+  },
+  "source": {
+    "name": "Online Retail, Chen (2015), UCI Machine Learning Repository",
+    "url": "https://archive.ics.uci.edu/dataset/352/online%2Bretail",
+    "doi": "https://doi.org/10.24432/C5BW33",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/deed.es"
+  }
+}

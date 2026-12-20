@@ -1,0 +1,6 @@
+﻿tipo_registro,filas_despues,importe_neto_gbp,importe_positivo_gbp,importe_negativo_gbp,lineas_importe_cero,diferencia_importe_gbp
+venta_normal,524877,10631048.744,10631048.744,0.0,0,0.0
+cancelacion_C,9251,-893979.73,0.0,-893979.73,0,0.0
+linea_precio_cero,1174,0.0,0.0,0.0,1174,0.0
+devolucion_sin_prefijo_C,1336,0.0,0.0,0.0,1336,0.0
+ajuste_comercial_deuda,3,-11062.06,11062.06,-22124.12,0,0.0
